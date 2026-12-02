@@ -1,0 +1,7 @@
+examples/*/images/
+examples/*/overlays/
+fonts/
+*.mp4
+*.mov
+__pycache__/
+.DS_Store
