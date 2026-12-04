@@ -1,0 +1,28 @@
+{
+ "_note": "Veo 3.1 Lite image-to-video motion prompts for Yonok Nakhon (Flow, 9:16, 720p, 8 s). Start frame = images/sNN.jpg. Veo audio is discarded.",
+ "suffix": " Paper-collage animation, keep the illustrated style, no new objects, no text.",
+ "hide_face": " The widow's face is never shown; she always stays turned away from camera.",
+ "hide_face_shots": ["12"],
+ "shots": {
+  "01": "The dark lake surface ripples gently, the small ring of ripples spreads outward, the drowned temple roofs shimmer faintly under the water, moonlight flickers. Very slow push-in.",
+  "02": "The river water flows slowly along its curves, morning mist drifts between the mountains, tiny boats glide. Slow downward tilt over the valley.",
+  "03": "The prince, seen from behind, stands still as wind moves the grass and his cloth, the parasol sways slightly, mist rolls through the valley ahead. Slow push-in from behind.",
+  "04": "The long procession walks forward slowly over the hills, elephants sway, banners and parasols flutter, dust and mist drift. Slow pan following the line.",
+  "05": "Villagers lift and lay bricks and raise wooden posts on the old ruins, leaves sway on the overgrown walls. Gentle slow push-in.",
+  "06": "Boats drift on the river, market people move about, flags flutter, the dark clouds on the horizon slowly grow. Slow push-in.",
+  "07": "The fishermen pull hard on the nets, the giant white eel writhes and coils on the pier, villagers step back in fear, water splashes. Slight slow push-in.",
+  "08": "The white eel lies still on the pier while beneath the dark water the shadow of the Naga slowly moves and its eyes glow brighter. Slow downward tilt toward the water.",
+  "09": "Villagers eat and pass bowls, lantern flames and cooking fires flicker, steam rises from the pots, the one dark house stays dark. Slow push-in.",
+  "10": "The ground shakes, the cracks widen, lanterns swing, roof tiles fall, villagers run from their houses. Handheld shaking camera.",
+  "11": "The temple roofs and golden chedi tilt and sink as dark water surges and swirls through the city, waves rise. Shaking camera, slow pull-back.",
+  "12": "Still grey dawn, the water barely moves, mist drifts across the lake, the widow seen from behind stands quietly on the steps. Very slow push-in from behind.",
+  "13": "Water birds fly across the golden sky, reeds sway, the small fishing boat drifts on the calm lake. Slow pan.",
+  "14": "The candle flame flickers, the monk slowly turns a palm-leaf page, warm light shifts on the table. Slow push-in.",
+  "15": "The ground slumps and cracks spread, river water pours into the sinking land, dust and smoke rise, birds scatter. Slow pull-back.",
+  "16": "The survivors walk forward along the misty path, the torch flame flickers, mist drifts. Slow pan following them.",
+  "17": "On the left the white eel slowly uncoils on the dark water, on the right bricks crumble from the crack. Static camera.",
+  "18": "The white eel glides slowly over the sunken ruins, weeds sway, light rays shimmer through the water, tiny bubbles rise. Slow drift.",
+  "19": "The small oil lamp flame flickers, faint steam rises from the bowl of rice, shadows shift. Very slow push-in.",
+  "20": "The lake reflections ripple softly, the sky glows from orange to deep blue, mist drifts over the mountains, the chedi spire stays still. Very slow push-in."
+ }
+}

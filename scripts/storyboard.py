@@ -47,7 +47,7 @@ for pi, pg in enumerate(pages):
         d.text((x + 58, y + 39), f'{k:02d}', font=fN, fill=(250, 244, 230), anchor='mm')
         ty = y + IH + 16
         d.text((x, ty), f"{s['start']}  ·  {s['seconds']:.2f} วิ", font=fT, fill=MUTE); ty += 40
-        for ln in wrap(' '.join(s.get('subtitle') or ['(ชื่อเรื่อง)']), fS, IW)[:3]: d.text((x, ty), ln, font=fS, fill=INK); ty += 40
+        for ln in wrap(' '.join(s.get('subtitle') or [s.get('narration') or '(ชื่อเรื่อง)']), fS, IW)[:3]: d.text((x, ty), ln, font=fS, fill=INK); ty += 40
         if s.get('card'):
             for ln in wrap(f"ป้าย: {s['card']['title']} / {s['card'].get('subtitle', '')}", fC, IW)[:2]: d.text((x, ty), ln, font=fC, fill=RED); ty += 34
         for ln in wrap('ภาพ: ' + s.get('scene', ''), fC, IW)[:2]: d.text((x, ty), ln, font=fC, fill=MUTE); ty += 34
